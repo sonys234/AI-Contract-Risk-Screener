@@ -1,0 +1,5 @@
+PAYMENT TERMS: The Company will pay all vendor invoices on a Net-60 day basis. We do not accept Net-30 or immediate payment terms under any circumstances.
+
+AUTO-RENEWAL: The Company strictly prohibits auto-renewing contracts. All software and service subscriptions must require manual written approval from the IT Director to renew at the end of the term.
+
+LIABILITY: The Vendor's maximum liability in the event of a data breach or service failure must be at least $1,000,000. We will not sign contracts that cap the vendor's liability below this amount.
